@@ -93,6 +93,7 @@
           "name": "הרב אלדר לוי | טוען רבני (מ.ר. 2123), דיין מוסמך ובורר - ייצוג בדיני משפחה וגירושין",
           "isPartOf": { "@id": "https://my-rabbinic-website.github.io/my-rabbinicl-seit/#website" },
           "about": { "@id": "https://my-rabbinic-website.github.io/my-rabbinicl-seit/#legalservice" },
+          "mainEntity": { "@id": "https://my-rabbinic-website.github.io/my-rabbinicl-seit/#legalservice" },
           "primaryImageOfPage": {
             "@type": "ImageObject",
             "url": "https://pics.paypal.com/00/p/N2ZlY2Q5MWEtZDc2Mi00OWQzLWEzNzgtNWNmYTM5ZWZhN2Qx/image_3.JPG"
@@ -125,7 +126,7 @@
           "image": "https://pics.paypal.com/00/p/N2ZlY2Q5MWEtZDc2Mi00OWQzLWEzNzgtNWNmYTM5ZWZhN2Qx/image_3.JPG",
           "telephone": "+972-53-4192798",
           "email": "tifarteha@gmail.com",
-          "knowsLanguage": ["he"],
+          "knowsLanguage": ["he-IL"],
           "knowsAbout": [
             "ייצוג בהליכי גירושין",
             "דיני משפחה",
@@ -187,7 +188,16 @@
           "email": "tifarteha@gmail.com",
           "priceRange": "₪₪",
           "currenciesAccepted": "ILS",
+          "paymentAccepted": "Cash, Credit Card, Bank Transfer",
           "founder": { "@id": "https://my-rabbinic-website.github.io/my-rabbinicl-seit/#person" },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+              "opens": "09:00",
+              "closes": "19:00"
+            }
+          ],
           "location": [
             {
               "@type": "Place",
@@ -199,6 +209,11 @@
                 "addressRegion": "מחוז הדרום",
                 "postalCode": "8776100",
                 "addressCountry": "IL"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 31.4214,
+                "longitude": 34.5889
               }
             },
             {
@@ -209,16 +224,63 @@
                 "streetAddress": "העצמאות 1",
                 "addressLocality": "באר שבע",
                 "addressRegion": "מחוז הדרום",
+                "postalCode": "8410000",
                 "addressCountry": "IL"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 31.2439,
+                "longitude": 34.7931
               }
             }
           ],
           "areaServed": [
+            {
+              "@type": "GeoCircle",
+              "geoMidpoint": {
+                "@type": "GeoCoordinates",
+                "latitude": 31.3450,
+                "longitude": 34.6800
+              },
+              "geoRadius": "80000"
+            },
             { "@type": "Country", "name": "ישראל" },
             { "@type": "City", "name": "נתיבות" },
             { "@type": "City", "name": "באר שבע" },
+            { "@type": "City", "name": "קריית גת" },
             { "@type": "City", "name": "אשקלון" },
             { "@type": "City", "name": "אשדוד" },
+            { "@type": "City", "name": "שדרות" },
+            { "@type": "City", "name": "אופקים" },
+            { "@type": "City", "name": "דימונה" },
+            { "@type": "City", "name": "ערד" },
+            { "@type": "City", "name": "אילת" },
+            { "@type": "City", "name": "קריית מלאכי" },
+            { "@type": "City", "name": "רהט" },
+            { "@type": "City", "name": "ירוחם" },
+            { "@type": "City", "name": "מצפה רמון" },
+            { "@type": "City", "name": "להבים" },
+            { "@type": "City", "name": "מיתר" },
+            { "@type": "City", "name": "עומר" },
+            { "@type": "AdministrativeArea", "name": "מועצה אזורית שדות נגב" },
+            { "@type": "AdministrativeArea", "name": "מועצה אזורית מרחבים" },
+            { "@type": "AdministrativeArea", "name": "מועצה אזורית אשכול" },
+            { "@type": "AdministrativeArea", "name": "מועצה אזורית שער הנגב" },
+            { "@type": "AdministrativeArea", "name": "מועצה אזורית חוף אשקלון" },
+            { "@type": "AdministrativeArea", "name": "מועצה אזורית בני שמעון" },
+            { "@type": "AdministrativeArea", "name": "מועצה אזורית רמת הנגב" },
+            { "@type": "AdministrativeArea", "name": "מועצה אזורית לכיש" },
+            { "@type": "AdministrativeArea", "name": "מועצה אזורית יואב" },
+            { "@type": "AdministrativeArea", "name": "מועצה אזורית שפיר" },
+            { "@type": "AdministrativeArea", "name": "מועצה אזורית הערבה התיכונה" },
+            { "@type": "AdministrativeArea", "name": "מועצה אזורית חבל אילות" },
+            { "@type": "City", "name": "מדרשת בן גוריון" },
+            { "@type": "City", "name": "בית קמה" },
+            { "@type": "City", "name": "סעד" },
+            { "@type": "City", "name": "כפר עזה" },
+            { "@type": "City", "name": "בארי" },
+            { "@type": "City", "name": "ניר עם" },
+            { "@type": "City", "name": "יד מרדכי" },
             { "@type": "City", "name": "ירושלים" },
             { "@type": "City", "name": "תל אביב" }
           ],
@@ -230,6 +292,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "serviceType": "ייצוג בהליכי גירושין ודיני משפחה",
                   "name": "ייצוג בהליכי גירושין ודיני משפחה בבית הדין הרבני",
                   "description": "ייצוג אסטרטגי מלא לגברים ולנשים בתביעות גירושין, שלום בית, מרוץ סמכויות, משמורת ילדים, הסדרי שהות, מזונות וחלוקת רכוש."
                 }
@@ -238,6 +301,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "serviceType": "תביעות כתובה",
                   "name": "תביעות כתובה והגנה מתביעות כתובה",
                   "description": "ניהול תביעות כתובה גבוהות והגנה הלכתית-משפטית על פי פסיקת בתי הדין הרבניים ואבן העזר."
                 }
@@ -246,6 +310,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "serviceType": "בוררות עסקית ודיני ממונות",
                   "name": "בוררות עסקית ודיני ממונות (חושן משפט)",
                   "description": "ניהול הליכי בוררות מחייבים בסכסוכים עסקיים, שותפויות, נדל\"ן, קבלנים וסכסוכי שכנים עם פסק בורר תקף משפטית."
                 }
@@ -254,6 +319,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "serviceType": "עריכת הסכמי ממון וצוואות",
                   "name": "הסכמי ממון, הסכמי גירושין וצוואות",
                   "description": "עריכת הסכמי ממון, הסכמי שלום בית ולחלופין גירושין, וצוואות בעלות תוקף הלכתי ומשפטי מלא."
                 }
@@ -262,6 +328,7 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
+                  "serviceType": "ערעורים לבית הדין הרבני הגדול",
                   "name": "ערעורים לבית הדין הרבני הגדול ובירור יוחסין",
                   "description": "ייצוג בערעורים בבית הדין הרבני הגדול בירושלים, תיקי בירור יהדות ויוחסין, וייעוץ מקצועי לעורכי דין ומייצגים."
                 }
@@ -272,6 +339,7 @@
         {
           "@type": "FAQPage",
           "@id": "https://my-rabbinic-website.github.io/my-rabbinicl-seit/#faq",
+          "inLanguage": "he-IL",
           "mainEntity": [
             {
               "@type": "Question",
